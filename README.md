@@ -9,7 +9,7 @@
 ## 关联项目
 
 - 浏览器插件：[Aikaxiya/chrome-video-message-plugin](https://github.com/Aikaxiya/chrome-video-message-plugin)
-- 本机联调目录：`D:\java\RustProject\谷歌消息插件`
+- 例如本机联调目录：`D:\java\RustProject\谷歌消息插件`
 
 两个项目通过统一的本地 JSON 协议通信，协议版本 `v: 1`。
 
